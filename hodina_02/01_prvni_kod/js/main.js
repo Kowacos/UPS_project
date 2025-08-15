@@ -40,15 +40,15 @@ console.table(items)
 let cart = [
     {
         title: "Donald Duck",
-        price: 258
+        price: 600
     },
     {
         title: "Wolf of Wall street",
-        price: 250
+        price: 500
     },
     {
         title: "Milionar from chatrrc",
-        price: 255
+        price: 400
     },
 
 ];
