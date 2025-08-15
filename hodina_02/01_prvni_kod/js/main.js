@@ -43,11 +43,11 @@ let cart = [
         price: 199
     },
     {
-        title: "Wolf of wall street",
+        title: "Wolf of Wall street",
         price: 250
     },
     {
-        title: "Milionar z chatrce",
+        title: "Milionar from chatrc",
         price: 255
     },
 
