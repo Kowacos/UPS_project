@@ -22,7 +22,7 @@ console.log(subtotal);
 let moovie = {
     title: "Wolf of wall street",
     price: 35,
-    year: 2016,
+    year: 2026,
     director: "nevim"
 }
 let songa = {
