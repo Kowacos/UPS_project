@@ -28,7 +28,7 @@ let moovie = {
 let songa = {
     title: "Hafanana",
     source: "Spotify",
-    year: 1995,
+    year: 1996,
     singer: "Daniel Nekonečný"
 }
 let items = [moovie, songa];
