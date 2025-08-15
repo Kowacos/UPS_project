@@ -47,7 +47,7 @@ let cart = [
         price: 250
     },
     {
-        title: "Milionar from chatrc",
+        title: "Milionar from chatrrc",
         price: 255
     },
 
