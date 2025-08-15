@@ -65,10 +65,5 @@ for (let item of items) {
     console.log(`Název: ${item.title}, Rok: ${item.year}`);
 }
 
-
 console.log(`Celková hodnota košíku: ${totalPrice} Kč`);
-cart.sort((a, b) => b.price - a.price)
-console.table(cart);
-}
-// cykly
 
