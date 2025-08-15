@@ -20,7 +20,7 @@ if (locale === "cz") {
 console.log(subtotal);
 // objekty
 let moovie = {
-    title: "Wolf of wall street",
+    title: "Vlk of wall street",
     price: 35,
     year: 2026,
     director: "nevim"
