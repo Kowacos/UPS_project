@@ -40,7 +40,7 @@ console.table(items)
 let cart = [
     {
         title: "Donald Duck",
-        price: 199
+        price: 258
     },
     {
         title: "Wolf of Wall street",
